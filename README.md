@@ -1,4 +1,8 @@
-## Hi there 👋
+## Ranjith S — Fintech Reporting Engineer at Razorpay
+Building automation tools for payment & MF settlement reconciliation.
+4.5 years owning SEBI/BSE/NSE regulatory reporting pipelines.
+Currently building: Gmail-based UTR reconciliation agent
+Stack: Python · SQL · SFTP · Gmail API
 
 <!--
 **ranjithsrzp/ranjithsrzp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
